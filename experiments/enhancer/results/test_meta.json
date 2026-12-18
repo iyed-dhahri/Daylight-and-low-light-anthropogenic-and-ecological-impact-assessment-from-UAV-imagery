@@ -1,0 +1,33 @@
+{
+  "selected": "kd0_tv10",
+  "epoch": 14,
+  "seg_sha256": [
+    "92dc7859f9dc9280980a0b8506b679ff29d9fbc008bf938403d244f9b0c5b496",
+    "92dc7859f9dc9280980a0b8506b679ff29d9fbc008bf938403d244f9b0c5b496"
+  ],
+  "versions": {
+    "python": "3.11.0",
+    "torch": "2.5.1+cu124",
+    "cuda": "12.4",
+    "torchvision": "0.20.1+cu124",
+    "smp": "0.5.0",
+    "albumentations": "2.0.6",
+    "numpy": "1.26.4",
+    "opencv": "4.11.0",
+    "gpu": "NVIDIA H200"
+  },
+  "seconds": 178.94160056114197,
+  "mean_s_per_image": {
+    "day/none": 0.010496957673587734,
+    "day/enh": 0.06993031286841465,
+    "night_synt/none": 0.008360510642329852,
+    "night_synt/zdce": 0.010124040408473875,
+    "night_synt/enh": 0.00999465763154957,
+    "night_kind/none": 0.0077618095651268955,
+    "night_kind/zdce": 0.012588795160667764,
+    "night_kind/enh": 0.01254453006821374
+  },
+  "day_none_identical_to_sweep": true,
+  "night_synt_none_identical_to_sweep": true,
+  "night_kind_none_identical_to_sweep": true
+}

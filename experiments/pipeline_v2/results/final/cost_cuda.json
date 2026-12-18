@@ -1,0 +1,62 @@
+{
+  "device": "cuda",
+  "gpu": "NVIDIA H200",
+  "params_experts": {
+    "eco_classifier": 11178564,
+    "turbidity": 11179077
+  },
+  "params": {
+    "luminance classifier": 0,
+    "task-trained enhancer": 79416,
+    "Zero-DCE (pretrained)": 79416,
+    "AnthropEco-Net": 24724680,
+    "MobileNetV2": 2226434
+  },
+  "latency": {
+    "luminance classifier": {
+      "mean_ms": 1.2782900594174862,
+      "std_ms": 0.20179130873622464,
+      "n": 200
+    },
+    "task-trained enhancer": {
+      "mean_ms": 5.1513424795120955,
+      "std_ms": 0.005193263321116658,
+      "n": 200
+    },
+    "Zero-DCE (pretrained)": {
+      "mean_ms": 5.444779684767127,
+      "std_ms": 0.1616964458060596,
+      "n": 200
+    },
+    "AnthropEco-Net": {
+      "mean_ms": 19.97843511402607,
+      "std_ms": 0.266718917250483,
+      "n": 200
+    },
+    "AnthropEco-Net (forward only)": {
+      "mean_ms": 16.174762099981308,
+      "std_ms": 0.014682066802108332,
+      "n": 200
+    },
+    "full new pipeline": {
+      "mean_ms": 27.101801512762904,
+      "std_ms": 0.2613723751222881,
+      "n": 200
+    },
+    "MobileNetV2 off-the-shelf (500^2)": {
+      "mean_ms": 32.564897956326604,
+      "std_ms": 19.828102250255693,
+      "n": 200
+    },
+    "MobileNetV2 fine-tuned (224^2)": {
+      "mean_ms": 3.7683898862451315,
+      "std_ms": 0.45910008687118947,
+      "n": 200
+    },
+    "experts + fusion (BlockB.masks)": {
+      "mean_ms": 167.88134823553264,
+      "std_ms": 258.03418976045907,
+      "n": 200
+    }
+  }
+}

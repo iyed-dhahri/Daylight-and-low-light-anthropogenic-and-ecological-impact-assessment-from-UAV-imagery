@@ -1,0 +1,16 @@
+# Versions used for every number in the paper (Python 3.11.0, CUDA 12.4)
+torch==2.5.1
+torchvision==0.20.1
+segmentation-models-pytorch==0.5.0
+timm==1.0.14
+albumentations==2.0.6
+numpy==1.26.4
+opencv-python==4.11.0.86
+scikit-image==0.25.0
+scipy==1.15.1
+pillow==11.1.0
+matplotlib==3.10.0
+tqdm==4.67.1
+# KinD baseline only (CPU build is sufficient)
+tensorflow==2.21.0
+tf-slim==1.1.0

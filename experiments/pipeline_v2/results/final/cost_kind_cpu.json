@@ -1,0 +1,14 @@
+{
+  "device": "cpu",
+  "cpu_model": "AMD EPYC 9254 24-Core Processor",
+  "tf_threads": 48,
+  "params": 8016008,
+  "latency": {
+    "KinD rho=3": {
+      "mean_ms": 265.13863830827177,
+      "std_ms": 5.938002276123138,
+      "n": 200
+    }
+  },
+  "gpu": "N/A (TensorFlow build without GPU support)"
+}

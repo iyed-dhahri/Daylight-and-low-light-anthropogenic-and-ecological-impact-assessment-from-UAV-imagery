@@ -1,0 +1,504 @@
+{
+  "block_a": "task-trained enhancer (kd0_tv10, epoch 14)",
+  "classifier_name": "luminance rule (tau = 84)",
+  "tau": 84,
+  "eval_size": 1024,
+  "n_ids": 450,
+  "seg_ckpt": "weights/best_segformer.pth",
+  "seg_sha256": [
+    "92dc7859f9dc9280980a0b8506b679ff29d9fbc008bf938403d244f9b0c5b496",
+    "92dc7859f9dc9280980a0b8506b679ff29d9fbc008bf938403d244f9b0c5b496"
+  ],
+  "seg_unchanged": true,
+  "classifier": {
+    "day": {
+      "n_day": 450,
+      "n_night": 0,
+      "accuracy": 1.0,
+      "day_recall": 1.0,
+      "night_recall": 0.0,
+      "false_day": 0,
+      "false_day_rate": 0.0
+    },
+    "night_synt": {
+      "n_day": 0,
+      "n_night": 450,
+      "accuracy": 1.0,
+      "day_recall": 0.0,
+      "night_recall": 1.0,
+      "false_day": 0,
+      "false_day_rate": 0.0
+    },
+    "night_kind": {
+      "n_day": 0,
+      "n_night": 450,
+      "accuracy": 1.0,
+      "day_recall": 0.0,
+      "night_recall": 1.0,
+      "false_day": 0,
+      "false_day_rate": 0.0
+    },
+    "night_all": {
+      "n_day": 0,
+      "n_night": 900,
+      "accuracy": 1.0,
+      "day_recall": 0.0,
+      "night_recall": 1.0,
+      "false_day": 0,
+      "false_day_rate": 0.0
+    },
+    "all": {
+      "n_day": 450,
+      "n_night": 900,
+      "accuracy": 1.0,
+      "day_recall": 1.0,
+      "night_recall": 1.0,
+      "false_day": 0,
+      "false_day_rate": 0.0
+    }
+  },
+  "segmentation": {
+    "day": {
+      "never": {
+        "headA_mIoU": 0.763110456575855,
+        "headA_mDice": 0.8642191666732238,
+        "headA_pixel_acc": 0.8898789825020342,
+        "headA_per_class_IoU": {
+          "background": 0.8234892567207733,
+          "building-intact": 0.6709282941942946,
+          "building-damaged": 0.6908935053567932,
+          "road": 0.7612106408732607,
+          "water": 0.8168914063490722,
+          "tree": 0.8152496359609357
+        },
+        "headB_mIoU": 0.8708620026591631,
+        "headB_mDice": 0.9290576915718085,
+        "headB_pixel_acc": 0.9579872030612157,
+        "headB_per_class_IoU": {
+          "natural": 0.950002520301884,
+          "anthropogenic": 0.7917214850164421
+        },
+        "n_block_a": 0
+      },
+      "gated": {
+        "headA_mIoU": 0.763110456575855,
+        "headA_mDice": 0.8642191666732238,
+        "headA_pixel_acc": 0.8898789825020342,
+        "headA_per_class_IoU": {
+          "background": 0.8234892567207733,
+          "building-intact": 0.6709282941942946,
+          "building-damaged": 0.6908935053567932,
+          "road": 0.7612106408732607,
+          "water": 0.8168914063490722,
+          "tree": 0.8152496359609357
+        },
+        "headB_mIoU": 0.8708620026591631,
+        "headB_mDice": 0.9290576915718085,
+        "headB_pixel_acc": 0.9579872030612157,
+        "headB_per_class_IoU": {
+          "natural": 0.950002520301884,
+          "anthropogenic": 0.7917214850164421
+        },
+        "n_block_a": 0
+      },
+      "oracle": {
+        "headA_mIoU": 0.763110456575855,
+        "headA_mDice": 0.8642191666732238,
+        "headA_pixel_acc": 0.8898789825020342,
+        "headA_per_class_IoU": {
+          "background": 0.8234892567207733,
+          "building-intact": 0.6709282941942946,
+          "building-damaged": 0.6908935053567932,
+          "road": 0.7612106408732607,
+          "water": 0.8168914063490722,
+          "tree": 0.8152496359609357
+        },
+        "headB_mIoU": 0.8708620026591631,
+        "headB_mDice": 0.9290576915718085,
+        "headB_pixel_acc": 0.9579872030612157,
+        "headB_per_class_IoU": {
+          "natural": 0.950002520301884,
+          "anthropogenic": 0.7917214850164421
+        },
+        "n_block_a": 0
+      },
+      "always": {
+        "headA_mIoU": 0.6441976491524691,
+        "headA_mDice": 0.7803043912093525,
+        "headA_pixel_acc": 0.823620074907399,
+        "headA_per_class_IoU": {
+          "background": 0.7409771387312212,
+          "building-intact": 0.5268539310127838,
+          "building-damaged": 0.5448966873096122,
+          "road": 0.6248536589248399,
+          "water": 0.7220367962350792,
+          "tree": 0.7055676827012787
+        },
+        "headB_mIoU": 0.8068816766121317,
+        "headB_mDice": 0.8883629116785996,
+        "headB_pixel_acc": 0.9357386372092936,
+        "headB_per_class_IoU": {
+          "natural": 0.9250902220042818,
+          "anthropogenic": 0.6886731312199816
+        },
+        "n_block_a": 450
+      }
+    },
+    "night_synt": {
+      "never": {
+        "headA_mIoU": 0.5185973433954149,
+        "headA_mDice": 0.665835275852643,
+        "headA_pixel_acc": 0.763472682407324,
+        "headA_per_class_IoU": {
+          "background": 0.6784366275041175,
+          "building-intact": 0.4227043614530267,
+          "building-damaged": 0.2534427020729287,
+          "road": 0.403241164784202,
+          "water": 0.7170505827857037,
+          "tree": 0.6367086217725102
+        },
+        "headB_mIoU": 0.6357476181715337,
+        "headB_mDice": 0.7511163428507381,
+        "headB_pixel_acc": 0.8825921799139126,
+        "headB_per_class_IoU": {
+          "natural": 0.8726751205474006,
+          "anthropogenic": 0.39882011579566684
+        },
+        "n_block_a": 0
+      },
+      "gated": {
+        "headA_mIoU": 0.5223139065506507,
+        "headA_mDice": 0.6775791320453574,
+        "headA_pixel_acc": 0.7440881176111849,
+        "headA_per_class_IoU": {
+          "background": 0.6595231622550148,
+          "building-intact": 0.4447077420713375,
+          "building-damaged": 0.33555930430774605,
+          "road": 0.46333810167921263,
+          "water": 0.6846143107887399,
+          "tree": 0.546140818201853
+        },
+        "headB_mIoU": 0.6990766537313946,
+        "headB_mDice": 0.8082273609066173,
+        "headB_pixel_acc": 0.8993488903036416,
+        "headB_per_class_IoU": {
+          "natural": 0.8875384753226362,
+          "anthropogenic": 0.5106148321401531
+        },
+        "n_block_a": 450
+      },
+      "oracle": {
+        "headA_mIoU": 0.5223139065506507,
+        "headA_mDice": 0.6775791320453574,
+        "headA_pixel_acc": 0.7440881176111849,
+        "headA_per_class_IoU": {
+          "background": 0.6595231622550148,
+          "building-intact": 0.4447077420713375,
+          "building-damaged": 0.33555930430774605,
+          "road": 0.46333810167921263,
+          "water": 0.6846143107887399,
+          "tree": 0.546140818201853
+        },
+        "headB_mIoU": 0.6990766537313946,
+        "headB_mDice": 0.8082273609066173,
+        "headB_pixel_acc": 0.8993488903036416,
+        "headB_per_class_IoU": {
+          "natural": 0.8875384753226362,
+          "anthropogenic": 0.5106148321401531
+        },
+        "n_block_a": 450
+      },
+      "always": {
+        "headA_mIoU": 0.5223139065506507,
+        "headA_mDice": 0.6775791320453574,
+        "headA_pixel_acc": 0.7440881176111849,
+        "headA_per_class_IoU": {
+          "background": 0.6595231622550148,
+          "building-intact": 0.4447077420713375,
+          "building-damaged": 0.33555930430774605,
+          "road": 0.46333810167921263,
+          "water": 0.6846143107887399,
+          "tree": 0.546140818201853
+        },
+        "headB_mIoU": 0.6990766537313946,
+        "headB_mDice": 0.8082273609066173,
+        "headB_pixel_acc": 0.8993488903036416,
+        "headB_per_class_IoU": {
+          "natural": 0.8875384753226362,
+          "anthropogenic": 0.5106148321401531
+        },
+        "n_block_a": 450
+      }
+    },
+    "night_kind": {
+      "never": {
+        "headA_mIoU": 0.6074112198889939,
+        "headA_mDice": 0.7480272613344443,
+        "headA_pixel_acc": 0.8103826003999822,
+        "headA_per_class_IoU": {
+          "background": 0.730115892518101,
+          "building-intact": 0.45382226739311815,
+          "building-damaged": 0.45963511915199456,
+          "road": 0.5447638677443207,
+          "water": 0.7542399703025444,
+          "tree": 0.7018902022238848
+        },
+        "headB_mIoU": 0.7774449031490878,
+        "headB_mDice": 0.8677821245947281,
+        "headB_pixel_acc": 0.9277866006311863,
+        "headB_per_class_IoU": {
+          "natural": 0.9172757704102694,
+          "anthropogenic": 0.6376140358879062
+        },
+        "n_block_a": 0
+      },
+      "gated": {
+        "headA_mIoU": 0.6026947544601325,
+        "headA_mDice": 0.7478277492090154,
+        "headA_pixel_acc": 0.7909598191634181,
+        "headA_per_class_IoU": {
+          "background": 0.7038702048747857,
+          "building-intact": 0.4922773555984073,
+          "building-damaged": 0.48716141227763615,
+          "road": 0.5805103172064449,
+          "water": 0.7288324200501202,
+          "tree": 0.6235168167534008
+        },
+        "headB_mIoU": 0.7853491189230929,
+        "headB_mDice": 0.8735093873948045,
+        "headB_pixel_acc": 0.9292728797761842,
+        "headB_per_class_IoU": {
+          "natural": 0.9184557547538273,
+          "anthropogenic": 0.6522424830923584
+        },
+        "n_block_a": 450
+      },
+      "oracle": {
+        "headA_mIoU": 0.6026947544601325,
+        "headA_mDice": 0.7478277492090154,
+        "headA_pixel_acc": 0.7909598191634181,
+        "headA_per_class_IoU": {
+          "background": 0.7038702048747857,
+          "building-intact": 0.4922773555984073,
+          "building-damaged": 0.48716141227763615,
+          "road": 0.5805103172064449,
+          "water": 0.7288324200501202,
+          "tree": 0.6235168167534008
+        },
+        "headB_mIoU": 0.7853491189230929,
+        "headB_mDice": 0.8735093873948045,
+        "headB_pixel_acc": 0.9292728797761842,
+        "headB_per_class_IoU": {
+          "natural": 0.9184557547538273,
+          "anthropogenic": 0.6522424830923584
+        },
+        "n_block_a": 450
+      },
+      "always": {
+        "headA_mIoU": 0.6026947544601325,
+        "headA_mDice": 0.7478277492090154,
+        "headA_pixel_acc": 0.7909598191634181,
+        "headA_per_class_IoU": {
+          "background": 0.7038702048747857,
+          "building-intact": 0.4922773555984073,
+          "building-damaged": 0.48716141227763615,
+          "road": 0.5805103172064449,
+          "water": 0.7288324200501202,
+          "tree": 0.6235168167534008
+        },
+        "headB_mIoU": 0.7853491189230929,
+        "headB_mDice": 0.8735093873948045,
+        "headB_pixel_acc": 0.9292728797761842,
+        "headB_per_class_IoU": {
+          "natural": 0.9184557547538273,
+          "anthropogenic": 0.6522424830923584
+        },
+        "n_block_a": 450
+      }
+    },
+    "night_all": {
+      "never": {
+        "headA_mIoU": 0.5639261168335785,
+        "headA_mDice": 0.7101305930963183,
+        "headA_pixel_acc": 0.7869276414036531,
+        "headA_per_class_IoU": {
+          "background": 0.7028408026914141,
+          "building-intact": 0.43891797933935006,
+          "building-damaged": 0.36351448124782537,
+          "road": 0.4727895296657546,
+          "water": 0.735412832406228,
+          "tree": 0.6700810756508992
+        },
+        "headB_mIoU": 0.7068924653951256,
+        "headB_mDice": 0.8139727880368999,
+        "headB_pixel_acc": 0.9051893902725494,
+        "headB_per_class_IoU": {
+          "natural": 0.8943645859858318,
+          "anthropogenic": 0.5194203448044193
+        },
+        "n_block_a": 0
+      },
+      "gated": {
+        "headA_mIoU": 0.5623054685641097,
+        "headA_mDice": 0.7138237646924015,
+        "headA_pixel_acc": 0.7675239683873014,
+        "headA_per_class_IoU": {
+          "background": 0.680745431357478,
+          "building-intact": 0.46915719003406864,
+          "building-damaged": 0.41125239909042466,
+          "road": 0.5206669942962122,
+          "water": 0.7063032300427924,
+          "tree": 0.5857075665636821
+        },
+        "headB_mIoU": 0.7418936376514358,
+        "headB_mDice": 0.8419481438380494,
+        "headB_pixel_acc": 0.914310885039913,
+        "headB_per_class_IoU": {
+          "natural": 0.9027546995289016,
+          "anthropogenic": 0.5810325757739698
+        },
+        "n_block_a": 900
+      },
+      "oracle": {
+        "headA_mIoU": 0.5623054685641097,
+        "headA_mDice": 0.7138237646924015,
+        "headA_pixel_acc": 0.7675239683873014,
+        "headA_per_class_IoU": {
+          "background": 0.680745431357478,
+          "building-intact": 0.46915719003406864,
+          "building-damaged": 0.41125239909042466,
+          "road": 0.5206669942962122,
+          "water": 0.7063032300427924,
+          "tree": 0.5857075665636821
+        },
+        "headB_mIoU": 0.7418936376514358,
+        "headB_mDice": 0.8419481438380494,
+        "headB_pixel_acc": 0.914310885039913,
+        "headB_per_class_IoU": {
+          "natural": 0.9027546995289016,
+          "anthropogenic": 0.5810325757739698
+        },
+        "n_block_a": 900
+      },
+      "always": {
+        "headA_mIoU": 0.5623054685641097,
+        "headA_mDice": 0.7138237646924015,
+        "headA_pixel_acc": 0.7675239683873014,
+        "headA_per_class_IoU": {
+          "background": 0.680745431357478,
+          "building-intact": 0.46915719003406864,
+          "building-damaged": 0.41125239909042466,
+          "road": 0.5206669942962122,
+          "water": 0.7063032300427924,
+          "tree": 0.5857075665636821
+        },
+        "headB_mIoU": 0.7418936376514358,
+        "headB_mDice": 0.8419481438380494,
+        "headB_pixel_acc": 0.914310885039913,
+        "headB_per_class_IoU": {
+          "natural": 0.9027546995289016,
+          "anthropogenic": 0.5810325757739698
+        },
+        "n_block_a": 900
+      }
+    },
+    "all": {
+      "never": {
+        "headA_mIoU": 0.6281834292981117,
+        "headA_mDice": 0.7653049614209007,
+        "headA_pixel_acc": 0.8212447551031135,
+        "headA_per_class_IoU": {
+          "background": 0.738526073683779,
+          "building-intact": 0.503862172061803,
+          "building-damaged": 0.4749929708604442,
+          "road": 0.5703235996146674,
+          "water": 0.7628117133810808,
+          "tree": 0.7185840461868955
+        },
+        "headB_mIoU": 0.761820678722503,
+        "headB_mDice": 0.8564902884826049,
+        "headB_pixel_acc": 0.9227886612021048,
+        "headB_per_class_IoU": {
+          "natural": 0.9121050870681372,
+          "anthropogenic": 0.6115362703768688
+        },
+        "n_block_a": 0
+      },
+      "gated": {
+        "headA_mIoU": 0.626442881817726,
+        "headA_mDice": 0.7663777774041138,
+        "headA_pixel_acc": 0.8083089730922124,
+        "headA_per_class_IoU": {
+          "background": 0.7220463588686299,
+          "building-intact": 0.5292902978466458,
+          "building-damaged": 0.49963654731491264,
+          "road": 0.6006431011831452,
+          "water": 0.7435215789894678,
+          "tree": 0.6635194067035544
+        },
+        "headB_mIoU": 0.7843126831027345,
+        "headB_mDice": 0.8727916825928743,
+        "headB_pixel_acc": 0.9288696577136805,
+        "headB_per_class_IoU": {
+          "natural": 0.9180093849298091,
+          "anthropogenic": 0.65061598127566
+        },
+        "n_block_a": 900
+      },
+      "oracle": {
+        "headA_mIoU": 0.626442881817726,
+        "headA_mDice": 0.7663777774041138,
+        "headA_pixel_acc": 0.8083089730922124,
+        "headA_per_class_IoU": {
+          "background": 0.7220463588686299,
+          "building-intact": 0.5292902978466458,
+          "building-damaged": 0.49963654731491264,
+          "road": 0.6006431011831452,
+          "water": 0.7435215789894678,
+          "tree": 0.6635194067035544
+        },
+        "headB_mIoU": 0.7843126831027345,
+        "headB_mDice": 0.8727916825928743,
+        "headB_pixel_acc": 0.9288696577136805,
+        "headB_per_class_IoU": {
+          "natural": 0.9180093849298091,
+          "anthropogenic": 0.65061598127566
+        },
+        "n_block_a": 900
+      },
+      "always": {
+        "headA_mIoU": 0.5894569946963901,
+        "headA_mDice": 0.7368546147437357,
+        "headA_pixel_acc": 0.7862226705606673,
+        "headA_per_class_IoU": {
+          "background": 0.6993244313147741,
+          "building-intact": 0.4875572367317796,
+          "building-damaged": 0.4548026623780167,
+          "road": 0.556906291459808,
+          "water": 0.7115935001970124,
+          "tree": 0.6265578460969499
+        },
+        "headB_mIoU": 0.7636000611862923,
+        "headB_mDice": 0.8580798338576404,
+        "headB_pixel_acc": 0.9214534690963732,
+        "headB_per_class_IoU": {
+          "natural": 0.9100673787946841,
+          "anthropogenic": 0.6171327435779004
+        },
+        "n_block_a": 1350
+      }
+    }
+  },
+  "seconds": 214.5166528224945,
+  "versions": {
+    "python": "3.11.0",
+    "torch": "2.5.1+cu124",
+    "cuda": "12.4",
+    "torchvision": "0.20.1+cu124",
+    "smp": "0.5.0",
+    "albumentations": "2.0.6",
+    "numpy": "1.26.4",
+    "opencv": "4.11.0",
+    "gpu": "NVIDIA H200"
+  }
+}

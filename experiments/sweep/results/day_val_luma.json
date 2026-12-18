@@ -1,0 +1,5 @@
+{
+  "mean_luma": 134.98063797366137,
+  "n_images": 150,
+  "definition": "mean over the val subset of each image's mean BT.601 luma (0..255), native size"
+}

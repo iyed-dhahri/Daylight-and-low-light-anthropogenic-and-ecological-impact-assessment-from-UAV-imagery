@@ -1,0 +1,47 @@
+{
+  "args": {
+    "name": "kd1_tv0",
+    "lkd": 1.0,
+    "ltv": 0.0,
+    "epochs": 30,
+    "patience": 5,
+    "bs": 32,
+    "crop": 768,
+    "lr": 0.0001,
+    "wd": 0.0001,
+    "workers": 16,
+    "seed": 0,
+    "limit": 0
+  },
+  "versions": {
+    "python": "3.11.0",
+    "torch": "2.5.1+cu124",
+    "cuda": "12.4",
+    "torchvision": "0.20.1+cu124",
+    "smp": "0.5.0",
+    "albumentations": "2.0.6",
+    "numpy": "1.26.4",
+    "opencv": "4.11.0",
+    "gpu": "NVIDIA H200"
+  },
+  "seg_sha256_before": "92dc7859f9dc9280980a0b8506b679ff29d9fbc008bf938403d244f9b0c5b496",
+  "loss": "MTLLoss (Head A: weighted CE + Dice; Head B: 0.5 * CE) + lkd * KD + ltv * TV",
+  "n_train": 3595,
+  "steps_per_epoch": 112,
+  "seg_sha256_after": "92dc7859f9dc9280980a0b8506b679ff29d9fbc008bf938403d244f9b0c5b496",
+  "seg_unchanged": true,
+  "best_epoch": 16,
+  "best_dark_crit": 0.7110959951973868,
+  "last_epoch": 21,
+  "best_val": {
+    "dark_A": 0.6252585608552805,
+    "dark_B": 0.796933429539493,
+    "dark_crit": 0.7110959951973868,
+    "synt_A": 0.5278736421214626,
+    "synt_B": 0.7072448050443345,
+    "synt_crit": 0.6175592235828986,
+    "kind_A": 0.6234555905611682,
+    "kind_B": 0.7871993217229254,
+    "kind_crit": 0.7053274561420468
+  }
+}

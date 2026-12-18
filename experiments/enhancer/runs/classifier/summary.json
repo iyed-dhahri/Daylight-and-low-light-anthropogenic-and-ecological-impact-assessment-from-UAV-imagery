@@ -1,0 +1,6 @@
+{
+  "best_epoch": 9,
+  "val_bal_acc": 1.0,
+  "val_loss": 4.884031295659952e-05,
+  "init": "weights/mbv2_best_model.pth"
+}

@@ -1,0 +1,68 @@
+{
+  "seconds": 371.3483364582062,
+  "seg_sha256": [
+    "92dc7859f9dc9280980a0b8506b679ff29d9fbc008bf938403d244f9b0c5b496",
+    "92dc7859f9dc9280980a0b8506b679ff29d9fbc008bf938403d244f9b0c5b496"
+  ],
+  "seg_unchanged": true,
+  "checks": {
+    "day": {
+      "none_vs_sweep": true,
+      "none_vs_enhancer_run": true,
+      "enh_vs_enhancer_run": true,
+      "luma_decisions_vs_evaluate_v2": true
+    },
+    "night_synt": {
+      "none_vs_sweep": true,
+      "none_vs_enhancer_run": true,
+      "zdce_vs_enhancer_run": true,
+      "enh_vs_enhancer_run": true,
+      "luma_decisions_vs_evaluate_v2": true,
+      "kind3_vs_sweep_info": {
+        "per_image_identical": false,
+        "images_differing_A": 366,
+        "mIoU_here": [
+          0.4519489090578533,
+          0.5985640645317406
+        ],
+        "mIoU_sweep": [
+          0.45195021444806854,
+          0.5985642480299945
+        ]
+      }
+    },
+    "night_kind": {
+      "none_vs_sweep": true,
+      "none_vs_enhancer_run": true,
+      "zdce_vs_enhancer_run": true,
+      "enh_vs_enhancer_run": true,
+      "luma_decisions_vs_evaluate_v2": true,
+      "kind3_vs_sweep_info": {
+        "per_image_identical": false,
+        "images_differing_A": 389,
+        "mIoU_here": [
+          0.5854168905626005,
+          0.7474217150724463
+        ],
+        "mIoU_sweep": [
+          0.5854178747262254,
+          0.7474215602425645
+        ]
+      }
+    }
+  },
+  "versions": {
+    "python": "3.11.0",
+    "torch": "2.5.1+cu124",
+    "cuda": "12.4",
+    "torchvision": "0.20.1+cu124",
+    "smp": "0.5.0",
+    "albumentations": "2.0.6",
+    "numpy": "1.26.4",
+    "opencv": "4.11.0",
+    "gpu": "NVIDIA H200"
+  },
+  "tau": 84,
+  "enhancer": "kd0_tv10 epoch 14",
+  "note": "run aborted after saving all outputs on the (then strict) kind3-vs-sweep check; check made informational, see RESULTS_FINAL.md"
+}

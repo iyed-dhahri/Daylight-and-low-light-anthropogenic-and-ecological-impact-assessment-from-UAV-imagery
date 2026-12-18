@@ -1,0 +1,65 @@
+{
+  "device": "cpu",
+  "cpu_model": "AMD EPYC 9254 24-Core Processor",
+  "torch_threads": 48,
+  "cpus_available": 48,
+  "threads_per_core": 1,
+  "params_experts": {
+    "eco_classifier": 11178564,
+    "turbidity": 11179077
+  },
+  "params": {
+    "luminance classifier": 0,
+    "task-trained enhancer": 79416,
+    "Zero-DCE (pretrained)": 79416,
+    "AnthropEco-Net": 24724680,
+    "MobileNetV2": 2226434
+  },
+  "latency": {
+    "luminance classifier": {
+      "mean_ms": 1.363471755757928,
+      "std_ms": 0.12376560467745112,
+      "n": 200
+    },
+    "task-trained enhancer": {
+      "mean_ms": 651.9404915906489,
+      "std_ms": 167.25702410792906,
+      "n": 200
+    },
+    "Zero-DCE (pretrained)": {
+      "mean_ms": 535.5420631077141,
+      "std_ms": 122.81243189221938,
+      "n": 200
+    },
+    "AnthropEco-Net": {
+      "mean_ms": 2519.5902214944363,
+      "std_ms": 658.3845987330409,
+      "n": 200
+    },
+    "AnthropEco-Net (forward only)": {
+      "mean_ms": 2555.4222304280847,
+      "std_ms": 815.0240860175869,
+      "n": 200
+    },
+    "full new pipeline": {
+      "mean_ms": 3123.867612387985,
+      "std_ms": 697.9130058723512,
+      "n": 200
+    },
+    "MobileNetV2 off-the-shelf (500^2)": {
+      "mean_ms": 89.56146721728146,
+      "std_ms": 291.872142372726,
+      "n": 200
+    },
+    "MobileNetV2 fine-tuned (224^2)": {
+      "mean_ms": 29.3636189494282,
+      "std_ms": 37.06063919042317,
+      "n": 200
+    },
+    "experts + fusion (BlockB.masks)": {
+      "mean_ms": 2786.461098352447,
+      "std_ms": 784.4138386205809,
+      "n": 200
+    }
+  }
+}

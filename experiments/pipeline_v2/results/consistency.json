@@ -1,0 +1,20 @@
+{
+  "day": {
+    "orig_A": true,
+    "orig_B": true,
+    "cond_A": true,
+    "cond_B": true
+  },
+  "night_synt": {
+    "orig_A": true,
+    "orig_B": true,
+    "cond_A": true,
+    "cond_B": true
+  },
+  "night_kind": {
+    "orig_A": true,
+    "orig_B": true,
+    "cond_A": true,
+    "cond_B": true
+  }
+}
